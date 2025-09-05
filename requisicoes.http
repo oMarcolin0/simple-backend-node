@@ -1,0 +1,16 @@
+POST http://localhost:3333/courses
+Content-Type:  application/json
+
+{
+    "title":"cu"
+}
+
+
+
+### Listar todos os cursos
+GET http://localhost:3333/courses
+Content-Type: application/json
+
+### Buscar um curso específico pelo ID
+GET http://localhost:3333/courses/ede804f6-06cf-4105-b032-34515597dd18
+Content-Type: application/json
